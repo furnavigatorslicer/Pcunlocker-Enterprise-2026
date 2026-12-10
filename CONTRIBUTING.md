@@ -1,7 +1,7 @@
 # Pcunlocker Enterprise
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Pcunlocker-Enterprise-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Pcunlocker-Enterprise-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 Pcunlocker Enterprise is an essential disk management and data backup utility for managing drive partitions, safeguarding system state, and restoring files.
